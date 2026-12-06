@@ -8,19 +8,19 @@ published the next day. Free data, updated here every morning.
 ## Latest
 
 <!-- latest:start -->
-**97.87** (7-day average, 2026-09-04 = 100), data through **2026-12-04**, published 2026-12-05 08:25Z.
+**97.47** (7-day average, 2026-09-04 = 100), data through **2026-12-05**, published 2026-12-06 08:25Z.
 
 | | |
 |---|---|
-| Daily index | 95.91 |
-| Change, 1 day | +0.38% |
-| Change, 7 days | -2.82% |
-| Change, 28 days | -3.59% |
-| Change since 2026-09-04 | -2.13% |
-| Employers in the panel | 31,224 |
-| Open postings in the panel | 2,728,993 |
-| New postings this week, share of open | 8.5% |
-| Postings closed this week, share of open | 13.4% |
+| Daily index | 98.13 |
+| Change, 1 day | +2.62% |
+| Change, 7 days | -3.11% |
+| Change, 28 days | -3.99% |
+| Change since 2026-09-04 | -2.53% |
+| Employers in the panel | 31,236 |
+| Open postings in the panel | 2,860,648 |
+| New postings this week, share of open | 11.4% |
+| Postings closed this week, share of open | 13.7% |
 <!-- latest:end -->
 
 ## Why it exists
